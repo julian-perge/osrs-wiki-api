@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "osrs-wiki-api-mcp": {
-      "command": "bun",
-      "args": ["run", "mcp/server.ts"]
-    }
-  }
-}
